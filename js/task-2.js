@@ -24,3 +24,24 @@ const images = [
     alt: "Lighthouse Coast Sea",
   }
 ];
+
+const sel = document.querySelector(".gallery");
+const markup = images
+  .map((image) => `<li class=list-item><img src=${image.url} alt="${image.alt}" width="360"></li>`)
+  .join("");
+
+// const ulGal = document.querySelector(".gallery");
+sel.insertAdjacentHTML("beforeend", markup)
+sel.style.display = "flex";
+sel.style.flexWrap = "wrap";
+sel.style.gap = "24px";
+sel.style.rowGap = "40px"; 
+sel.style.listStyleType = "none";
+sel.style.alighItems = "center";
+sel.style.maxWidth = "1128px";
+sel.style.minHeight = "300px"
+sel.style.justifyContent = "center";
+sel.style.margin = "auto";
+sel.style.paddingLeft = "0";
+sel.style.paddingTop = "100px"
+
